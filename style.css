@@ -33,11 +33,12 @@ body {
     justify-content: space-around;
     padding: 100px;
     height: 100vh;
+    font-size: 50px;
 }
 .caixa-info-texto {
    
-    margin: 100px;
     width: 40%;
+    padding: 20px;
 }
 .div2 {
    
@@ -112,9 +113,10 @@ p{
     font-size: 26px;
     cursor: pointer;
 }
-.cabecalho a:hover, p:hover {
+.cabecalho a:hover{
     color: red;
     transition: ease-in-out 0.5s;
+    font-size: 28px;
   
 }
 
@@ -134,4 +136,58 @@ p:hover {
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
+}
+.whatsapp-icon {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+   
+}
+
+.texto-animado {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+}
+
+/* Balão de mensagem */
+.texto-animado::before {
+    content: "Olá! Podemos ajudar?";
+    position: absolute;
+    bottom: 75px;
+    right: -10px;
+    background: #ffffff;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 12px;
+    font-size: 13px;
+    white-space: nowrap;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+    animation: aparecer 1s ease-in-out infinite alternate;
+}
+
+/* Pontinha do balão */
+.texto-animado::after {
+    content: "";
+    position: absolute;
+    bottom: 65px;
+    right: 12px;
+    border-width: 8px 8px 0;
+    border-style: solid;
+    border-color: #ffffff transparent transparent;
+}
+
+@keyframes aparecer {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-5px);
+    }
 }
