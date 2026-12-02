@@ -1,42 +1,17 @@
 
-.lets-go {
-    display: inline-block;
-    margin: 16px 8px;
-    padding: 10px 18px;
-    border: 3px solid #ffd700;
-    border-radius: 999px;
-    background: linear-gradient(135deg, #ff2d55, #ff9500);
-    color: #fff;
-    font-size: 24px;
-    font-weight: 900;
-    letter-spacing: 2px;
-    text-shadow: 2px 2px 0 #1d4ed8, 4px 4px 0 #111;
-    box-shadow: 0 8px 0 #7c2d12, 0 12px 18px rgba(0, 0, 0, 0.35);
-    transform: rotate(-2deg);
-    animation: lets-go-bounce 0.8s ease-in-out infinite alternate;
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+.logo{
+    width: 300px;
+
 }
 
-@keyframes lets-go-bounce {
-    from {
-        transform: rotate(-2deg) translateY(0) scale(1);
-    }
-    to {
-        transform: rotate(2deg) translateY(-8px) scale(1.05);
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .lets-go {
-        animation: none;
-    }
-}   
-
-img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 12px;
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+.logo-mario-luigi{
+    width: 400px;
+        
 }
 
 h1 {
@@ -48,11 +23,84 @@ h1 {
     margin-bottom: 24px;
 }
 
-.container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+body {  
     height: 100vh;
-    background-color: #f0f0f0;
+    
+}
+.caixa-principal {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 100px;
+    height: 100vh;
+}
+.caixa-info-texto {
+   
+    margin: 100px;
+    width: 40%;
+}
+.div2 {
+   
+    margin: 100px;
+}
+.caixa-video {
+   position: fixed;
+   top: 0;
+   bottom: 0;
+   right: 0;
+   left: 0;
+   z-index: -1;
+  
+}
+
+video {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mascara-video {
+    background: linear-gradient(
+        109deg,
+        rgba(10, 12, 16, 0.98) 15%,
+        rgba(10, 12, 16, 0.75) 50%,
+        rgba(14, 17, 24, 0.98) 100%
+    );
+
+    width: 100%;
+    height: 100%;  
+    position: fixed;
+    top: 0;
+    
+}
+button{
+    background-color: red;  
+    color: white;
+    width: 200px;
+    height: 50px;
+    border-radius: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer; <!-- Add a cursor pointer to indicate it's clickable -->
+    margin-top: 20px;
+}
+
+p{
+    font-size: 20px;
+    font-family: "mukta", sans-serif;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.cabecalho img {
+    width: 70px;
+    height: 50px;
+}
+
+.menu-nav {
+    color: white;   
+    width: 100px;
+
+
 }
