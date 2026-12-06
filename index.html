@@ -6,15 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mario-World</title>
     <link rel="stylesheet" href="style.css">
+    <script src="scripts.js" defer></script>
     <link rel="icon" type="image/x-icon" href="icons/favicon.ico">
 </head>
 
 <body>
     <div class="cabecalho">
         <img src="./assets/logo-cabecalho.png" alt="logo-cabecalho" class="logo-cabecalho" />
-        <a href="#" >Home</a>
-        <a href="#">Sobre</a>
-        <a href="#">Contato</a>
+        <a href="#">Home</a>
+        <a href="faleconosco.html">Fale Conosco</a>
+        <a href="servicos.html">Nossos Serviços</a>
+        <a href="sobre.html">Sobre</a>
     </div>
 
     <div class="caixa-principal">
@@ -24,7 +26,7 @@
                 mollitia iste earum assumenda et praesentium nobis minima laudantium, tempore pariatur rem,
                 dolorem placeat ut amet obcaecati quod possimus.</p>
 
-            <button>Entre em Contato.</button>
+            <button onclick = "mostrarFormulario()">Entre em Contato.</button>
         </div>
         <div class="div2">
             <img src="./assets/mario.png" alt="logo-mario-luigi" class="logo-mario-luigi" />
@@ -40,10 +42,25 @@
     <div>
         <p class="texto-animado"></p>
         <a href="https://wa.me/SEU_NUMERO" target="_blank">
-            <img src="./assets/whatsapp.png" alt="WhatsApp" class="whatsapp-icon"/>
+            <img src="./assets/whatsapp.png" alt="WhatsApp" class="whatsapp-icon" />
         </a>
 
-    </div>>
+    </div>
+    <form class= "formulario" action="https://formsubmit.co/SEU_EMAIL" method="POST">
+        <h2>Entre em Contato</h2>
+        <input type="text" name="name" placeholder="Seu Nome" required>
+        <input type="email" name="_replyto" placeholder="Seu Email" required>
+        <textarea name="message" placeholder="Sua Mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <!-- DIV apenas para usar a mascara degradê para o formulario  -->
+     <!-- e usar o clique para sair do formulario -->
+    <div class="mascara-formulario" onclick="esconderFormulario()"></div>
+
+    <div class="rodape">
+        <p class="texto-rodape">&copy; 2027 | WPS - Todos os direitos reservados.</p>
+    </div>
 </body>
 
 </html>

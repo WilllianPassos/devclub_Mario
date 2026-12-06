@@ -1,0 +1,320 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+body {
+    min-height: 100vh;
+    height: auto;
+    background-color: #0a0c10;
+    color: white;
+    font-family: "Mukta", sans-serif;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    position: relative;
+    z-index: 2;
+    flex-wrap: wrap;
+}
+
+/* ÁREA PRINCIPAL */
+
+.pagina-servicos {
+    width: 100%;
+    min-height: 100vh;
+    padding: 50px 5%;
+    position: relative;
+    z-index: 1;
+}
+
+.secao-servicos {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* TÍTULO */
+
+.titulo-servicos {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-servicos h1 {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.titulo-servicos p {
+    font-size: 22px;
+    color: #ffffff;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* GRADE DOS SERVIÇOS */
+
+.grade-servicos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 100%;
+}
+
+/* CARTÕES */
+
+.cartao-servico {
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.12),
+        rgba(255, 255, 255, 0.04)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+    padding: 30px 25px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.cartao-servico:hover {
+    transform: translateY(-10px);
+    border-color: #e52521;
+    box-shadow: 0 12px 30px rgba(229, 37, 33, 0.25);
+}
+
+/* ÍCONES */
+
+.icone-servico {
+    display: block;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* TÍTULOS DOS CARTÕES */
+
+.cartao-servico h3 {
+    font-size: 24px;
+    color: #fbd000;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e52521;
+    padding-bottom: 12px;
+}
+
+/* LISTA DE SERVIÇOS */
+
+.cartao-servico ul {
+    list-style: none;
+    padding: 0;
+}
+
+.cartao-servico li {
+    font-size: 16px;
+    color: #ffffff;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    padding-left: 22px;
+    position: relative;
+}
+
+/* MARCADOR PERSONALIZADO */
+
+.cartao-servico li::before {
+    content: "✔";
+    color: #43b047;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* ÁREA DE CONTATO */
+
+.chamada-servicos {
+    text-align: center;
+    margin-top: 70px;
+    padding: 45px 20px;
+
+    background: linear-gradient(
+        110deg,
+        rgba(229, 37, 33, 0.2),
+        rgba(4, 156, 216, 0.2)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+}
+
+.chamada-servicos h2 {
+    color: #fbd000;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.chamada-servicos p {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.chamada-servicos a {
+    display: inline-block;
+    background-color: #e52521;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+.chamada-servicos a:hover {
+    background-color: #43b047;
+    transform: scale(1.05);
+}
+
+/* RODAPÉ */
+
+.rodape-servicos {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.rodape-servicos p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+
+    .grade-servicos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .titulo-servicos h1 {
+        font-size: 50px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 650px) {
+
+    .pagina-servicos {
+        padding: 35px 15px;
+    }
+
+    .grade-servicos {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .titulo-servicos h1 {
+        font-size: 38px;
+    }
+
+    .titulo-servicos p {
+        font-size: 18px;
+    }
+
+    .cartao-servico {
+        padding: 25px 20px;
+    }
+
+    .cartao-servico h3 {
+        font-size: 21px;
+    }
+
+    .chamada-servicos h2 {
+        font-size: 25px;
+    }
+
+    .cabecalho {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .cabecalho a {
+        font-size: 18px;
+    }
+}
+.caixa-video {
+   position: fixed;
+   top: 0;
+   bottom: 0;
+   right: 0;
+   left: 0;
+   z-index: -1;
+}
+
+video {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mascara-video {
+    background: linear-gradient(
+        109deg,
+        rgba(10, 12, 16, 0.98) 15%,
+        rgba(10, 12, 16, 0.75) 50%,
+        rgba(14, 17, 24, 0.98) 100%
+    );
+
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+
+}
+    /* BOTÃO VOLTAR PARA HOME */
+
+.botao-voltar {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    margin: 25px 5%;
+    padding: 12px 22px;
+
+    background-color: #218c35;
+    color: white;
+
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+
+    border: 2px solid #fbd000;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+
+    transition: 0.3s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.botao-voltar:hover {
+    background-color: #e52521;
+    transform: translateY(-4px);
+}
+
+/* ÍCONE DO CANO */
+
+.icone-cano {
+    font-size: 28px;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.botao-voltar:hover .icone-cano {
+    transform: scale(1.2);
+}

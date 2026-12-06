@@ -11,7 +11,7 @@
 
 .logo-mario-luigi{
     width: 400px;
-        
+
 }
 
 h1 {
@@ -23,9 +23,9 @@ h1 {
     margin-bottom: 24px;
 }
 
-body {  
+body {
     height: 100vh;
-    
+
 }
 .caixa-principal {
     display: flex;
@@ -36,12 +36,13 @@ body {
     font-size: 50px;
 }
 .caixa-info-texto {
-   
-    width: 40%;
+
+    /* width: 40%; */
     padding: 20px;
+
 }
 .div2 {
-   
+
     margin: 100px;
 }
 .caixa-video {
@@ -51,7 +52,6 @@ body {
    right: 0;
    left: 0;
    z-index: -1;
-  
 }
 
 video {
@@ -70,13 +70,13 @@ video {
     );
 
     width: 100%;
-    height: 100%;  
+    height: 100%;
     position: fixed;
     top: 0;
-    
+
 }
 button{
-    background-color: red;  
+    background-color: red;
     color: white;
     width: 200px;
     height: 50px;
@@ -90,11 +90,11 @@ button{
 p{
     font-size: 20px;
     font-family: "mukta", sans-serif;
-    color: white;git
+    color: white;
     margin-bottom: 20px;
 }
 
-.cabecalho { 
+.cabecalho {
     display: flex;
     align-items: center;
     gap: 30px;
@@ -105,19 +105,20 @@ p{
 
 .cabecalho img {
     width: 100px;
-   
+
 }
 
 .cabecalho a {
     color: white;
     font-size: 26px;
     cursor: pointer;
+    text-decoration: none;
 }
 .cabecalho a:hover{
     color: red;
     transition: ease-in-out 0.5s;
     font-size: 28px;
-  
+
 }
 
 p {
@@ -144,9 +145,19 @@ p:hover {
     width: 60px;
     height: 60px;
     cursor: pointer;
-   
+
 }
 
+.texto-animado {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+}
+
+css
 .texto-animado {
     position: fixed;
     bottom: 50px;
@@ -191,3 +202,99 @@ p:hover {
         transform: translateY(-5px);
     }
 }
+
+.formulario {
+    display: flex;
+    gap: 10px;
+    background-color: white;
+    position: fixed;
+    top: 40%;
+    left: -260px;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: 10px;
+    width: 270px;
+    height: 300px;
+    z-index: 1;
+    transition: left ease-in-out 0.5s;
+    /* left: 50%;
+    transform: translateX(-50%); */
+}
+
+form input {
+    display: block;
+    height: 30px;
+    padding-left: 5px;
+    border-radius: 5px;
+    border-color: red;
+    border-style: solid;
+    border-width: 1px;
+    outline-color: green;
+}
+
+form textarea {
+   padding-left: 20px;
+    border-radius: 5px;
+    border-color: red;
+    border-style: solid;
+    border-width: 1px;
+    outline-color: green;
+    height: 100px;
+}
+
+form button {
+
+    align-self: center;
+    background-color: red;
+    color: white;
+    width: 100px;
+    height: 30px;
+    border-radius: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+h2 {
+
+    font-size: 24px;
+    font-family: mukta, sans-serif;
+    color: back;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    outline-color: green;
+
+}
+
+.texto-rodape {
+
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 5px;
+    text-align: center;
+    font-size: small;
+}
+
+.mascara-formulario {
+
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    background: linear-gradient(
+        109deg,
+        rgba(10, 12, 16, 0.99) 15%,
+        rgba(10, 12, 16, 0.7) 50%,
+        rgba(14, 17, 24, 0.99) 85%
+    );
+
+    visibility: hidden;
+    transition: visibility ease-in-out 0.5s;
+}
+
+
+
+
+
