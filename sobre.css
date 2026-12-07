@@ -71,7 +71,7 @@ body {
 }
 
 .cabecalho {
-    justify-content: center;
+    justify-content: left;
     gap: 15px;
 }
 
