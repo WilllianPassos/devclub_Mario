@@ -85,20 +85,32 @@ body {
 
 /* Botão voltar */
 
+/* BOTÃO VOLTAR */
+
 .botao-voltar {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 12px;
-    margin: 25px 5%;
+
+    width: fit-content;
+    max-width: max-content;
+
+    margin: 30px 5%;
     padding: 12px 22px;
+
     background-color: #218c35;
     color: white;
+
     text-decoration: none;
     font-size: 18px;
     font-weight: bold;
+
     border: 2px solid #fbd000;
     border-radius: 12px;
+
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+
     transition: 0.3s ease;
 }
 
