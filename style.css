@@ -271,17 +271,25 @@ h2 {
 
 }
 
-.texto-rodape {
-    position: relative;
-    bottom: 0;
-    left: 0;
+.rodape {
     width: 100%;
     padding: 15px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    font-size: small;
-    box-sizing: border-box;
     margin-top: auto;
+    box-sizing: border-box;
+}
 
+.texto-rodape {
+    width: 100%;
+    margin: 0;
+    padding: 5px;
+    text-align: center;
+    font-size: 14px;
+    color: white;
+    overflow-wrap: break-word;
 }
 
 .mascara-formulario {
